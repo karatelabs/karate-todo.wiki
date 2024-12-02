@@ -54,7 +54,7 @@ To start the server:
 gradle test --tests LocalRunner -i
 ```
 
-And then (in another terminal):
+And then to run performance tests (in another terminal):
 
 ```
 gradle gatling
