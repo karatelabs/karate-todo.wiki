@@ -1,4 +1,4 @@
-A sample `build.gradle` is provided below:
+A sample `build.gradle` is provided below. You can also use the [gradle](https://github.com/karatelabs/karate-todo/tree/gradle) branch of this repository.
 
 ```gradle
 plugins {
@@ -47,7 +47,13 @@ tasks.register('gatlingRun', JavaExec) {
 }
 ```
 
-To start the server:
+To run tests:
+
+```
+./gradlew test --tests ApiTest -i
+```
+
+To start the server (which brings up the sample app on http://localhost:8080):
 
 ```
 gradle test --tests LocalRunner -i
