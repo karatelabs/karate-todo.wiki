@@ -47,7 +47,7 @@ tasks.register('gatlingRun', JavaExec) {
 }
 ```
 
-To run tests:
+To check that things work, run the included JUnit `ApiTest`:
 
 ```
 ./gradlew test --tests ApiTest -i
