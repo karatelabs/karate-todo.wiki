@@ -37,12 +37,11 @@ repositories {
 
 // to run, type: "gradle gatling"
 tasks.register('gatlingRun', JavaExec) {
-    new File("${rootProject.layout.buildDirectory}/reports/gatling").mkdirs()
     classpath = sourceSets.test.runtimeClasspath
     mainClass = "io.gatling.app.Gatling"
     args = [
             '-s', 'app.perf.TodoSimulation',
-            '-rf', "${rootProject.layout.buildDirectory}/reports/gatling"
+            '-rf', "${layout.buildDirectory.get().asFile}/reports/gatling"
     ]
     systemProperties System.properties
 }
